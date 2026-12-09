@@ -1,7 +1,7 @@
 const cityButtons = [...document.querySelectorAll('[data-city]')];
 const gallery = document.getElementById('menu-gallery');
 const queryCity = new URLSearchParams(location.search).get('city');
-const menuVersion = '20261114-1';
+const menuVersion = '20261209-1';
 const cityConfig = {
   casablanca: { pages: 26, assetCity: 'casablanca' },
   laayoune: { pages: 26, assetCity: 'casablanca' },
